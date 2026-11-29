@@ -1,0 +1,6 @@
+# Declares code that was copied into this repo instead of installed
+# as a package. FOSSA scans these folders for license text.
+vendored-dependencies:
+  - name: fastcsv           # what to call it in FOSSA
+    path: vendor/fastcsv    # folder holding the copied code
+    version: "2019-copy"    # label for this copy (no official version)
