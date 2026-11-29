@@ -1,5 +1,0 @@
-# Tools engineers use while writing code. These are NOT included
-# in the shipped product.
-
-# Code-quality checker. License: GPL-2.0-or-later (copyleft).
-pylint==3.2.7
