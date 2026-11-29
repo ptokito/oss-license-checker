@@ -15,3 +15,8 @@ requests = "2.19.1"    # Apache-2.0, old version with known CVEs
 # Development-only dependencies: these NEVER ship
 [tool.poetry.group.dev.dependencies]
 pylint = "3.2.7"       # GPL-2.0, dev tool only
+
+# Tells tools (including FOSSA) that Poetry manages this project
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
